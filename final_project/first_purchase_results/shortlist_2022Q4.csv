@@ -1,0 +1,4 @@
+rank,rule,backtest_mean_actual_rate,state,prospects,trailing_units,history_first_buyers,history_exposures,raw_rate,median_rate
+1,raw,6.679453457,MD,30,46,12,131,9.160305344,8.976833977
+2,raw,6.679453457,TX,117,225,35,515,6.796116505,6.648275862
+3,raw,6.679453457,MI,53,97,18,272,6.617647059,6.453291699

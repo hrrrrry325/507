@@ -1,0 +1,17 @@
+metric,value
+source_orders,1850717
+source_min_date,2018-01-01
+orders_before_2018,0
+identifiable_orders_before_cutoff_any_address,1698714
+valid_state_orders_before_cutoff,1609933
+distinct_buyers_valid_state_orders,4948
+valid_state_orders_missing_category,85629
+headphone_orders_any_address,10475
+distinct_headphone_buyers_any_address,3187
+headphone_orders_valid_states,10112
+headphone_units_valid_states,10572
+headphone_orders_outside_valid_states,363
+nh_2021q3_shipping_active_buyers,27
+nh_2021q3_shipped_headphone_units,11
+nh_2021q3_shipping_headphone_buyers,3
+nh_2021q3_shipping_first_buyers,0

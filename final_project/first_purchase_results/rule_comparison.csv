@@ -1,0 +1,5 @@
+rule,mean_actual_rate,quarters,selected
+volume,5.875602952,9,False
+raw,6.679453457,9,True
+median,6.057173743,9,False
+all,5.770418777,9,False
